@@ -2,7 +2,7 @@
 
 A small document question-answering app built with Retrieval-Augmented Generation (RAG). Upload your own files, then ask questions in plain English. The app finds the most relevant passages in your documents, sends them to an LLM, and returns an answer along with the source file, page number, and similarity score so you can verify it.
 
-This project started from a LlamaIndex tutorial that answered questions from Wikipedia articles. I extended it to accept user-uploaded files, support multiple file types, and save the index to disk.
+This project started from a LlamaIndex project that answered questions from Wikipedia articles. I extended it to accept user-uploaded files, support multiple file types, and save the index to disk.
 
 ## What you need
 
